@@ -1,0 +1,18 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net8.0</TargetFramework>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Include="../src/Blueprint.cs" />
+    <Compile Include="../src/PlannerSession.cs" />
+    <Compile Include="../src/BuildProgress.cs" />
+    <Compile Include="../src/GuideOrder.cs" />
+    <Compile Include="../src/NetworkLayout.cs" />
+    <Compile Include="../src/Templates.cs" /><Compile Include="../src/Modules.cs" /><Compile Include="../src/Industry.cs" /><Compile Include="../src/Plumbing.cs" />
+    <Reference Include="Newtonsoft.Json">
+      <HintPath>$(MSBuildBinPath)/Newtonsoft.Json.dll</HintPath>
+    </Reference>
+  </ItemGroup>
+</Project>
+
