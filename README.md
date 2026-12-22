@@ -34,3 +34,7 @@
 - [Guides Not Included 的厕所回水、液桥优先与溢流接法](https://guidesnotincluded.ericc.ch/recycling-toilet-water/)
 - [Guides Not Included 的梯井供氧与起步建设](https://guidesnotincluded.ericc.ch/the-very-early-game/)
 - [房间判定](https://oxygennotincluded.wiki.gg/wiki/Room_Overlay)
+
+## 许可
+
+白楪（baiye-gift）的原创内容采用 [MIT + NO CLAUDE License（MITNC-1.0）](LICENSE) 源码可用许可。再分发和衍生作品须保留第 2 条对 Anthropic 等主体的授权限制。游戏资源及第三方内容沿用各自的许可条款。
